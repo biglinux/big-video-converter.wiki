@@ -22,8 +22,7 @@ This guide will walk you through all the features and options available in Big V
 After installation, you can launch Big Video Converter in several ways:
 
 1. **From Application Menu** - Look for "Big Video Converter" in your desktop environment's application launcher
-2. **From Terminal** - Type `big-video-converter`
-3. **From File Manager** - Right-click on an MKV file and select "Open with Big Video Converter" (if configured)
+2. **From File Manager** - Right-click on an MKV file and select "Open with Big Video Converter" (if configured)
 
 ### Main Interface
 
@@ -31,6 +30,9 @@ When you first open Big Video Converter, you'll see a clean interface with two m
 
 - **Convert Single File** - For converting one video at a time with full control
 - **Convert Multiple Files** - For batch processing entire directories
+
+![main-bvc2](https://github.com/user-attachments/assets/878f900d-b5dd-4b76-8f60-aead603c61eb)
+
 
 ---
 
@@ -45,9 +47,16 @@ When you first open Big Video Converter, you'll see a clean interface with two m
 5. **Click "Convert File"** to start the conversion
 6. **Monitor progress** in the conversion dialog
 
+
+![searching file2](https://github.com/user-attachments/assets/7a2cba4c-74ca-4223-8ef7-d1e8527231e8)
+
+
 ### Configuration Options
 
-Based on the screenshot, here are the available settings:
+
+<img width="583" height="439" alt="options" src="https://github.com/user-attachments/assets/67efd67f-9816-4103-916a-9cfd2e56c4bd" />
+
+
 
 #### GPU Acceleration (Hardware Acceleration)
 **Option:** `VAAPI (Intel/AMD)`
@@ -120,13 +129,6 @@ When enabled, this copies the video stream directly without re-encoding:
 
 **Use when:** You only need to change the container format (MKV to MP4) without modifying the video itself.
 
-#### Show Mouse Hover Help
-**Toggle:** ON (in screenshot)
-
-Displays helpful tooltips when you hover over options.
-
-**Recommendation:** Keep this enabled while learning the application.
-
 ---
 
 ## Batch Conversion
@@ -170,7 +172,7 @@ Option to create a detailed log file of the batch conversion process:
 **Toggle:** `Exclude original files`
 
 When enabled:
-- Automatically deletes the original MKV files after successful conversion
+- Automatically deletes the original files after successful conversion
 - Helps save disk space
 - ⚠️ **Use with caution** - make sure conversions are successful first!
 
@@ -258,6 +260,9 @@ During conversion, you'll see:
 - **Current file** - Which file is being processed (in batch mode)
 - **Encoding statistics** - Frame rate, bitrate, etc.
 
+<img width="1000" height="543" alt="process" src="https://github.com/user-attachments/assets/6c96ed53-228f-44b5-abb5-0bf62849cc02" />
+
+
 ### Understanding the Progress Dialog
 
 The progress dialog appears during conversion and shows:
@@ -276,7 +281,7 @@ You can **cancel** the conversion at any time by clicking the "Cancel" button.
 
 **Possible causes:**
 - GPU acceleration is not enabled
-- Using AV1 codec (very slow)
+- Using AV1 codec
 - Using "veryslow" compression preset
 - System resources are limited
 
