@@ -106,6 +106,13 @@ python big-video-converter.py
 ```
 
 ---
+
+## How to Use
+
+For detailed usage instructions, including step-by-step guides for single file and batch conversions, advanced settings, tips & best practices, and troubleshooting, please see the **[How to Use](https://github.com/biglinux/big-video-converter/wiki/How-to-Use)** page.
+
+---
+
 ## License
 
 This project is licensed under the **MIT License** - see the [LICENSE](https://github.com/biglinux/big-video-converter/blob/main/LICENSE) file for details.
