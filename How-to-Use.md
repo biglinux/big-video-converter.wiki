@@ -385,56 +385,6 @@ Big Video Converter also supports basic video editing:
 
 ---
 
-## Example Workflows
-
-### Workflow 1: Quick MKV to MP4 Conversion
-**Goal:** Convert MKV to MP4 without quality loss
-
-1. Open Big Video Converter
-2. Select single file mode
-3. Choose your MKV file
-4. Enable "Copy video without re-encoding"
-5. Set Audio to "Copy"
-6. Click "Convert File"
-
-**Result:** Fast conversion with identical quality.
-
----
-
-### Workflow 2: Compress Large 4K Videos
-**Goal:** Reduce file size of 4K videos for storage
-
-1. Open Big Video Converter
-2. Select single file or batch mode
-3. Set codec to "H.265"
-4. Set quality to "Medium"
-5. Set resolution to "1920x1080" (if 4K source)
-6. Set compression preset to "slow"
-7. Re-encode audio at 192kbps
-8. Click "Convert"
-
-**Result:** Significantly smaller files with good quality.
-
----
-
-### Workflow 3: Batch Convert Entire Library
-**Goal:** Convert a large collection of MKV files
-
-1. Open Big Video Converter
-2. Navigate to "Convert Multiple Files" tab
-3. Select directory with MKV files
-4. Set simultaneous processes to 3-4
-5. Configure desired codec and quality
-6. Enable log file generation
-7. **Disable** "Delete original files" for first run
-8. Click "Convert All MKVs"
-9. Review results
-10. If satisfied, run again with delete option enabled
-
-**Result:** Entire library converted efficiently.
-
----
-
 <p align="center">
   <strong>Need more help?</strong><br>
   Visit the <a href="https://github.com/biglinux/big-video-converter">GitHub repository</a> or the <a href="https://forum.biglinux.com.br">BigLinux forum</a>
