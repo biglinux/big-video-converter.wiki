@@ -372,7 +372,8 @@ Big Video Converter also supports basic video editing:
 - Adjust aspect ratio
 - Add watermarks (via advanced FFmpeg options)
 
-**Note:** For extensive video editing, consider dedicated video editing software like Kdenlive or Shotcut.
+![edit](https://github.com/user-attachments/assets/3433aeda-a7d1-4c46-aa69-f07969387141)
+
 
 ---
 
