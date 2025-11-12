@@ -355,15 +355,6 @@ Run `vainfo` in terminal to check VA-API support (for Intel/AMD).
 
 ---
 
-## Additional Resources
-
-- **FFmpeg Documentation:** [ffmpeg.org/documentation](https://ffmpeg.org/documentation.html)
-- **VA-API Setup Guide:** Check your Linux distribution's documentation
-- **BigLinux Forum:** [forum.biglinux.com.br](https://forum.biglinux.com.br)
-- **GitHub Issues:** [Report bugs or request features](https://github.com/biglinux/big-video-converter/issues)
-
----
-
 ## Video Editing Features
 
 Big Video Converter also supports basic video editing:
